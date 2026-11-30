@@ -17,7 +17,7 @@ O objetivo é apoiar gestores de saúde pública e analistas na identificação 
 ## 🖼️ Prévia das páginas
 
 ### 1. Visão Geral: Custos, Diagnósticos e Tendências Regionais
-KPIs gerais (81,47 Mi de internações, custo total de R$ 129,87 Bi, taxa de mortalidade de 4,30), principais diagnósticos e evolução por região ano a ano.
+KPIs gerais (Total de internações, custo total de R$ 129,87 Bi, taxa de mortalidade de 4,30), principais diagnósticos e evolução por região ano a ano.
 
 ### 2. Desempenho Regional: Custo, Permanência e Mortalidade
 Ranking dos estados por custo médio de internação, matriz de eficiência (custo x tempo de internação) e evolução da mortalidade hospitalar por região.
